@@ -1,0 +1,169 @@
+General Insights:-
+---------------------------------------------------------------------------
+Total student=6607
+average score=67.24
+minimum score=55
+maximum score=100
+average study hours=19.98
+average sleep hour=7.03
+----------------------------------------------------------------------------
+(Q)Do scores increase with study hours?
+yes — results clearly show that scores generally increase with study hours.
+
+From your data:
+
+Around 1–10 study hours, scores stay mostly in the 61–64 range
+Around 20–30 hours, scores rise into the 67–70 range
+Around 35–44 hours, scores move into the 71–78 range
+
+So there is a strong upward trend.
+------------------------------------------------------------------------------
+(Q)Does Improvement Slow Down?
+Yes, slightly.
+
+In the beginning, score improvement is more noticeable.
+
+Example:
+
+1 hour → 71.00
+10 hours → 64.39
+20 hours → 66.95
+30 hours → 70.62
+
+But after around 30+ study hours, the increase becomes less consistent.
+
+Example:
+
+31 → 70.69
+32 → 70.94
+33 → 70.03
+34 → 70.72
+
+The growth slows and fluctuates.
+
+This suggests:
+
+studying more helps,
+but after a certain point, other factors start mattering more:
+sleep
+attendance
+motivation
+previous knowledge
+stress levels
+------------------------------------------------------------------------------------
+prpfessional Insight:-
+Study hours positively impact exam performance, but the rate of improvement slows at higher study durations. This suggests diminishing returns, where additional study time alone does not guarantee significantly higher scores.
+------------------------------------------------------------------------------------
+study hours          total Students             average scores
+-------------------------------------------------------------------------------------
+high study hr        6548                       67.28
+modrate study hr     50                         62.08
+low study hr         9                          65.07
+-------------------------------------------------------------------------------------
+sleep hour analysis
+------------------------------------------------------------------------------------
+	Sleep_Hours	 average_score
+	4	          67.63
+	5	          67.30
+	6	          67.19
+	7	          7.24
+	8	          67.22
+	9	          67.15
+	10	          67.14
+-----------------------------------------------------------------------------------
+sleep range :- healthy,extra,low
+----------------------------------------------------------------------------------
+Healthy Sleep -->	 67.22
+Extra Sleep	  -->    67.15
+Low Sleep	  -->    67.40
+---------------------------------------------------------------------------------
+Attendence analysis :- good, low , excellent
+---------------------------------------------------------------------------------
+attendence category    total student   average score
+--------------------------------------------------------------------------------
+Good Attendance	        2465	            67.58
+Low Attendance	        2396	            64.76
+Excellent Attendance	1746	            70.14
+--------------------------------------------------------------------------------
+Extracurricular Activities
+--------------------------------------------------------------------------------
+extracuricular act      avg score
+------------------------------------------------------------------------------
+No	                     66.93
+Yes                    	 67.44
+
+-------------------------------------------------------------------------------------
+Parental Involvement Impact
+------------------------------------------------------------------------------------
+parent involImapact   avg score
+-----------------------------------------------------------------------------------
+High	               68.09
+Medium	               67.10
+Low	                   66.36
+
+--------------------------------------------------------------------------------------
+======================================================================================
+Which Factor Affected Scores the Most?
+-------------------------------------------------------------------------------------
+The strongest factor was:
+
+Attendance
+
+Students with higher attendance consistently scored better.
+
+From the dataset analysis:
+
+Attendance showed the strongest relationship with exam scores.
+Regular classroom participation appears to improve academic performance significantly.
+
+This is a strong business insight because it suggests schools should focus on improving attendance to boost student outcomes.
+-------------------------------------------------------------------------------------------------------------------------------
+
+What Surprised Me?
+-------------------------------------------------------------------------------------------------------------------------------
+One surprising insight was:
+
+Sleep hours did not show a very strong direct impact.
+
+Although healthy sleep helped maintain stable performance, the relationship was not as strong as study hours or attendance.
+
+This suggests:
+
+discipline,
+consistency,
+and classroom engagement
+
+may matter more than sleep duration alone in this dataset.
+
+Another surprising observation:
+
+Some students studying similar hours achieved different scores.
+
+This indicates academic success is influenced by multiple combined factors, not just study time.
+----------------------------------------------------------------------------------------------------------------------------------
+Were Extracurricular Activities Beneficial?
+-----------------------------------------------------------------------------------------------------------------------------------
+Yes — slightly beneficial.
+
+Students participating in extracurricular activities had marginally higher average exam scores compared to students who did not participate.
+
+This suggests extracurricular activities may help students by:
+
+improving discipline,
+reducing stress,
+increasing confidence,
+and supporting balanced development.
+
+However, the improvement was moderate rather than extremely large.
+======================================================================================================================================
+1. Attendance was the strongest factor influencing student performance.
+
+2. Students with higher study hours generally achieved better exam scores.
+
+3. Healthy sleep supported stable academic performance, though its direct impact was weaker than attendance and study habits.
+
+4. Extracurricular activities showed a small positive effect on academic performance.
+
+5. High-performing students typically combined strong attendance, regular study habits, and good previous academic records.
+
+6. Academic success depends on multiple lifestyle and behavioral factors rather than a single variable alone.

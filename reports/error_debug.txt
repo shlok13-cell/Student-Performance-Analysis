@@ -1,0 +1,9 @@
+IMPORTANT INTERVIEW POINT
+
+This debugging experience is actually valuable.
+
+In interviews you can say:
+
+“While building the ML pipeline, I encountered datatype conversion issues due to categorical string variables. I solved it using label encoding and datatype validation before model training.”
+
+That sounds professional.

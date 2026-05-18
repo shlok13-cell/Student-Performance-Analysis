@@ -1,0 +1,130 @@
+Observations from the Scatter Plot
+===============================================================================
+1. Upward Trend Present
+
+Yes, there is a clear upward trend.
+
+As Hours_Studied increases, Exam_Score also tends to increase.
+
+Students studying:
+
+fewer hours mostly scored in the lower range
+more hours generally achieved higher scores
+
+This indicates a positive relationship between study time and academic performance.
+================================================================================
+
+2. Strong Correlation?
+
+The correlation appears:
+
+Moderate Positive Correlation
+
+Why not perfectly strong?
+
+Because students with the same study hours still achieved different scores.
+
+Example:
+
+Some students studying 20 hours scored around 60–70
+Others scored above 90
+
+This means other factors also affect performance:
+
+attendance
+motivation
+sleep
+previous scores
+parental involvement
+=====================================================================
+3. Clusters Observed
+
+Yes — there are visible clusters.
+
+Main Cluster
+
+Most students are concentrated around:
+
+10–35 study hours
+60–75 exam scores
+
+This suggests the majority are average-to-good performers.
+
+High-Performer Cluster
+
+A smaller cluster exists with:
+
+15–30 study hours
+80–100 exam scores
+
+These are likely:
+
+highly motivated students
+students with better previous performance
+students with stronger academic habits
+================================================================
+4. Variability Insight
+
+The spread of scores widens as study hours increase.
+
+This suggests:
+
+studying more creates opportunity for high performance,
+but does not guarantee it.
+
+Student behavior and learning efficiency still matter.
+======================================================================
+
+1. The scatter plot shows a positive relationship between study hours and exam scores.
+
+2. Most students were clustered between 10–35 study hours and 60–75 exam scores, indicating an average performance segment.
+
+3. A smaller cluster of high-performing students achieved scores above 80 with moderate-to-high study hours.
+
+4. The relationship between study hours and exam scores was moderately positive rather than perfectly linear, suggesting additional factors influence academic performance.
+
+5. Increased study time improved the likelihood of higher scores, but performance variability remained significant among students with similar study durations.
+=======================================================================================================================
+The regression model achieved a reasonable R² score, indicating that student-related factors such as attendance, study hours, and previous scores effectively predict academic performance.
+
+=====================================================================================================================
+Which Factor Had Highest Importance?
+
+The strongest factor was:
+
+Attendance
+
+From the correlation heatmap:
+
+Attendance had the highest positive correlation with Exam_Score
+It showed stronger influence than study hours
+
+This suggests students attending classes regularly performed significantly better academically.
+==========================================================================================================================
+Did Study Hours Strongly Affect Scores?
+Yes — strongly, but not perfectly.
+
+Study hours showed a clear positive relationship with exam scores.
+
+From your:
+
+SQL analysis
+scatter plot
+heatmap
+
+you observed:
+
+students studying more generally scored higher
+but performance varied among students with similar study hours
+
+This means:
+
+study hours are important,
+but other factors also contribute:
+attendance
+motivation
+previous scores
+learning efficiency
+
+===================================================================================================================
+Study hours and attendance were the most influential factors affecting student performance. Attendance showed the strongest overall impact, while study hours demonstrated a strong positive relationship with exam scores.

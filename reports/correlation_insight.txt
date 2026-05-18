@@ -1,0 +1,50 @@
+What This Heatmap Shows
+1. Strongest Factors Affecting Exam Scores
+
+The heatmap reveals which variables have the highest influence on Exam_Score.
+
+Strongest Positive Factors:
+Factor	Correlation with Exam Score
+Attendance	0.58
+Hours_Studied	0.45
+Previous_Scores	0.18
+Tutoring_Sessions	0.16
+Interpretation:
+Attendance had the strongest impact.
+Study hours were the second most influential factor.
+Previous academic performance also contributed positively.
+Tutoring helped slightly.
+=============================================================================
+2. Positive vs Negative Relationships
+Positive Correlation
+
+When one variable increases, exam score also tends to increase.
+
+Examples:
+
+Attendance ↑ → Exam Score ↑
+Study Hours ↑ → Exam Score ↑
+Negative Correlation
+
+When one variable increases, exam score slightly decreases.
+
+Example:
+
+Sleep_Hours → -0.017
+
+But this value is extremely small, meaning sleep had almost no direct linear relationship in this dataset.
+=========================================================================================================
+
+3. Feature Importance Clues
+
+This heatmap helps identify the most useful variables for:
+
+machine learning models
+predictive analysis
+student performance forecasting
+Most Important Features:
+Attendance
+Hours_Studied
+Previous_Scores
+
+These would likely become top predictors in a regression model.
